@@ -1,0 +1,41 @@
+site_name: Morning Briefing Agent 실습 가이드
+site_description: Microsoft Foundry Agent Service로 Agentic App을 구축하고 Notion에 자동 저장하는 실습
+site_author: Skilleat
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - 홈: index.md
+  - 실습 개요: 00-overview.md
+  - 아키텍처: 01-architecture.md
+  - 사전 준비: 02-prerequisites.md
+  - Foundry Agent: 03-foundry-agent.md
+  - Foundry IQ: 04-foundry-iq.md
+  - Web Search: 05-web-search.md
+  - Routine: 06-routine.md
+  - Notion 설정: 07-notion-setup.md
+  - Azure Function: 08-azure-function.md
+  - OpenAPI Tool: 09-openapi-tool.md
+  - End-to-End 테스트: 10-end-to-end-test.md
+  - 트러블슈팅: 11-troubleshooting.md
+  - 비용 최적화: 12-cost-optimization.md
+  - 다음 단계: 13-next-steps.md

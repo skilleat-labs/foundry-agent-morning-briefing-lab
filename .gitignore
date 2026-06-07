@@ -1,0 +1,17 @@
+.DS_Store
+site/
+.venv/
+func/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Azure Functions settings can contain secrets.
+local.settings.json
+func/local.settings.json
+
+# Environment files
+.env
+.env.*
